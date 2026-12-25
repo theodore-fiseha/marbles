@@ -1,0 +1,19 @@
+{
+  "name": "marbles-biy",
+  "version": "1.0.0",
+  "description": "Marbles (ብይ): 2-5 player LAN marble game",
+  "type": "module",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "ws": "^8.23.4"
+  }
+}
